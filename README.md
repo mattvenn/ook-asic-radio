@@ -2,7 +2,7 @@
 
 # An open-source 433 MHz radio on a chip
 
-[![Made with Claude](https://img.shields.io/badge/Made%20with-Claude-D97757?logo=anthropic&logoColor=white)](https://claude.com/claude-code)
+[![Made with Gen AI](https://img.shields.io/badge/Made%20with-Gen%20AI-4B5563)](https://github.com/mattvenn/ook-asic-radio#how-it-was-made)
 
 Two boards with the same chip talk to each other over the air. Each one has two bare wires for an antenna and no other
 external parts. The transmitter keys an on-chip oscillator on and off (on-off keying, OOK) with a code set on 7 DIP
